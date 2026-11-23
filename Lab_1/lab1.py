@@ -90,7 +90,6 @@ def interactive(image, gray_bgr):
             try:
                 visible = cv2.getWindowProperty(window, cv2.WND_PROP_VISIBLE)
             except cv2.error:
-                # Qt может удалить окно до проверки видимости.
                 break
             if visible < 1:
                 break
