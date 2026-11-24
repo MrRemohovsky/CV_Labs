@@ -64,7 +64,6 @@ def interactive(image, gray_bgr):
         preview = desaturate(image, gray_bgr, rectangle, percent)
         if rectangle is not None:
             x0, y0, x1, y1 = rectangle
-            # Рамка видна только в окне.
             cv2.rectangle(preview, (x0, y0), (x1 - 1, y1 - 1), (30, 245, 255), 2)
         cv2.imshow(window, preview)
 
