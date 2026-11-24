@@ -1,7 +1,7 @@
 ﻿image,angle_deg,edge_coverage,result
-01_level.png,0.066,1.000,level
-02_near_level.png,1.571,0.994,level
-03_clockwise.png,8.057,0.998,tilted
 04_counterclockwise.png,-11.942,1.000,tilted
 05_sky.png,,,not found
+01_level.png,0.066,1.000,level
 06_competing_edge.png,4.587,0.946,tilted
+02_near_level.png,1.571,0.994,level
+03_clockwise.png,8.057,0.998,tilted
