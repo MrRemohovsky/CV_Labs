@@ -113,8 +113,7 @@ def run(video, weights, line, scale, output):
             if not writer.isOpened():
                 raise ValueError(f"Не удалось создать видео: {output}")
 
-        frame_number = 0  # Как в разметке.
-        # Не даём размеру округлиться до нуля.
+        frame_number = 0
         smaller_size = (max(1, width * scale // 100), max(1, height * scale // 100))
         while ok:
             if scale != 100:
